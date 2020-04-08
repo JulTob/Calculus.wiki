@@ -13,6 +13,10 @@ In this time and age is utterly absurd for a student in any field to study mathe
 
 The main focus of what I will call _The Old School_ has been to train “_mathematicians_” (and other related **STEM** [Science Technology Electronics & Mathematics] fields) to perform repetitive tasks without concerning on the meaning of the algebra they perform. 
 
+
+
+
+
 The deep understanding is moved aside and substituted by an apparent complexity that is more used to select the few students with the skills and (or) stubbornness to perform linguistic trickery on symbols with use of certain strict rules. 
 
 The meaning of these symbols can be quickly established only to be discarded in few seconds to use other more abstract linguistic symbols.
@@ -20,6 +24,18 @@ The meaning of these symbols can be quickly established only to be discarded in 
 > Find the X, but don’t ask Y.
 
 And as a teacher of Mathematics and lifelong Student, I am enraged by these methods. 
+
+Luckily, the advent of the information age is slowly changing the paradigm.
+
+
+[<img 
+src="http://img.youtube.com/vi/TzDhdvVg9_c/0.jpg" 
+alt="Calc1" 
+ width="228" 
+height="128" 
+align="right">
+](https://youtu.be/TzDhdvVg9_c)
+
 
 Any computer can nowadays perform these tasks and methods faster and probably better than most of us, obviously outperforming me and (even if they won’t admit it) your teachers and professors. And that’s always on your hand available to use.
 
