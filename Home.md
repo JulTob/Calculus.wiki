@@ -51,6 +51,16 @@ In Mathematics, both Visual and Linguistic thinking HAVE to be in harmony, produ
 
 With visual thinking, you can know the answer, in seconds, or at least you will understand the answer. With linguistic thinking, you will be precise in your answer. But Linguistic without Visual will be like speaking perfect sentences in a language you don’t understand. Maybe your answer makes no sense in real life.
 
+
+[<img 
+src="http://img.youtube.com/vi/w3GV9pumczQ/0.jpg" 
+alt="Calc1" 
+ width="228" 
+height="128" 
+align="right">
+](https://youtu.be/w3GV9pumczQ)
+
+
 Consider the Sentence in Spanish
 “El manzano corrió por el techo para masticar felicidad.”
 Well, if you know Spanish you will know that is a perfectly constructed sentence (correct me if I’m wrong), but it makes no sense (poetically, maybe?). The meaning is
