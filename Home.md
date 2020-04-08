@@ -34,3 +34,11 @@ Still sounds absurd, doesn’t it?
 
 You would be surprised how many people make absurdities analogue to this one, in mathematics. These are a product of a lack of understanding of what the symbols mean. With the right understanding of the concepts, words become tools to send messages. The same way an understanding of colour can build a masterpiece. Mathematics allows the same power of understanding and can become a new color palette which can be used to paint a new type of picture of the world, and it’s the best tool to build a new world.
 
+
+[<img 
+src="http://img.youtube.com/vi/WUvTyaaNkzM/0.jpg" 
+alt="NN" 
+ width="228" 
+height="128" 
+align="right">
+](https://youtu.be/WUvTyaaNkzM)
