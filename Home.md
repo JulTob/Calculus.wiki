@@ -1,5 +1,14 @@
 # The Importance of Visual Thinking
 
+
+[<img 
+src="http://img.youtube.com/vi/WUvTyaaNkzM/0.jpg" 
+alt="NN" 
+ width="228" 
+height="128" 
+align="right">
+](https://youtu.be/WUvTyaaNkzM)
+
 In this time and age is utterly absurd for a student in any field to study mathematics in the parameters that have become standard in both High Schools and Advanced Education Academia (Universities, Colleges, etc). 
 
 The main focus of what I will call _The Old School_ has been to train “_mathematicians_” (and other related **STEM** [Science Technology Electronics & Mathematics] fields) to perform repetitive tasks without concerning on the meaning of the algebra they perform. 
@@ -34,11 +43,3 @@ Still sounds absurd, doesn’t it?
 
 You would be surprised how many people make absurdities analogue to this one, in mathematics. These are a product of a lack of understanding of what the symbols mean. With the right understanding of the concepts, words become tools to send messages. The same way an understanding of colour can build a masterpiece. Mathematics allows the same power of understanding and can become a new color palette which can be used to paint a new type of picture of the world, and it’s the best tool to build a new world.
 
-
-[<img 
-src="http://img.youtube.com/vi/WUvTyaaNkzM/0.jpg" 
-alt="NN" 
- width="228" 
-height="128" 
-align="right">
-](https://youtu.be/WUvTyaaNkzM)
