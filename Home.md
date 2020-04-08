@@ -3,7 +3,7 @@
 
 [<img 
 src="http://img.youtube.com/vi/WUvTyaaNkzM/0.jpg" 
-alt="NN" 
+alt="Calc1" 
  width="228" 
 height="128" 
 align="right">
