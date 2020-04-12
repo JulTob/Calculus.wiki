@@ -14,6 +14,14 @@ In this time and age is utterly absurd for a student in any field to study mathe
 The main focus of what I will call _The Old School_ has been to train “_mathematicians_” (and other related **STEM** [Science Technology Electronics & Mathematics] fields) to perform repetitive tasks without concerning on the meaning of the algebra they perform. 
 
 
+[<img 
+src="http://img.youtube.com/vi/6sNeE-mMYB8/0.jpg" 
+alt="Calc1" 
+ width="228" 
+height="128" 
+align="right">
+](https://youtu.be/6sNeE-mMYB8)
+
 
 
 
